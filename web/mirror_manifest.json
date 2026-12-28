@@ -1,0 +1,49 @@
+{
+ "ok": {
+  "/": 14169,
+  "/images/logo.jpg": 158806,
+  "/css/radar.css": 17970,
+  "/css/menu-tokens.css": 1308,
+  "/css/menu-checkbox.css": 2007,
+  "/css/menu-slider.css": 2260,
+  "/css/menu-group-select.css": 2318,
+  "/css/macos-menubar.css": 12613,
+  "/css/stars-bg.css": 851,
+  "/images/Radar/Setting.png": 72444,
+  "/images/Radar/Players.png": 21547,
+  "/js/stars-bg.js": 24220,
+  "/js/pako.min.js": 46859,
+  "/js/item-entities.js": 26602,
+  "/js/menu-checkbox.js": 23259,
+  "/js/menu-slider.js": 41167,
+  "/js/menu-group-select.js": 38951,
+  "/js/macos-menubar.js": 41198,
+  "/js/radar.js": 199710
+ },
+ "failed": [
+  [
+   "/js/Radar/daodi.png",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "/js/Radar/Motorcycle.png",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "/js/Radar/Bear.png",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "/js/Item/Weapon/Punch.png",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "/js/Radar/Bicycle.png",
+   "HTTP Error 404: Not Found"
+  ],
+  [
+   "/js/Radar/Airplane.png",
+   "HTTP Error 404: Not Found"
+  ]
+ ]
+}

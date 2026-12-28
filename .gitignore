@@ -1,0 +1,9 @@
+# 构建中间产物，链接完成后无用途
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+
+# 本机生成的 Linux 部署包，单文件 328MB，超出 GitHub 100MB 限制，留在本地
+dist/

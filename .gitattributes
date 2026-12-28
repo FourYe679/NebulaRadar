@@ -1,0 +1,12 @@
+# 统一换行：仓库内文本以 LF 存储，Windows 批处理检出为 CRLF
+* text=auto eol=lf
+*.bat text eol=crlf
+
+# 二进制资源不做换行转换
+*.exe binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
+*.ttc binary

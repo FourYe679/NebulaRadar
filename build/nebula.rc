@@ -1,0 +1,2 @@
+// 星野采集端只嵌入图标，不包含任何驱动资源。
+IDI_ICON1 ICON "nebula.ico"

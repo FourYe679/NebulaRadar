@@ -1,0 +1,19 @@
+# 星野服务端 systemd 单元模板，由 deploy/install.sh 替换 @DEST@ 与 @PORT@ 后写入 /etc/systemd/system。
+[Unit]
+Description=Xingye Nebula Radar Node
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=@DEST@
+ExecStart=@DEST@/build/NebulaNode --ws-port @PORT@ --http-port @PORT@
+Restart=always
+RestartSec=3
+LimitNOFILE=65535
+NoNewPrivileges=true
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
